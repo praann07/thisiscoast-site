@@ -8,6 +8,7 @@
   <meta name="theme-color" content="#0B0D12" />
   <link rel="canonical" href="https://coastapp.in/" />
   <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
 
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://coastapp.in/" />
@@ -185,7 +186,8 @@
     .nav.on-paper { background:var(--nav-paper); }
     .nav.on-paper .logo { color:var(--on-paper); }
     .nav .wrap { display:flex; align-items:center; justify-content:space-between; height:72px; }
-    .logo { font-family:var(--font-display); font-size:32px; line-height:1; text-decoration:none; }
+    .logo { font-family:var(--font-display); font-size:32px; line-height:1; text-decoration:none; display:inline-flex; align-items:center; gap:10px; }
+    .logo img { width:36px; height:36px; border-radius:9px; flex:none; }
     .nav .btn { min-height:44px; padding:12px 20px; font-size:15px; }
 
     /* ---------- the world: one animated street behind every chapter ---------- */
@@ -432,7 +434,7 @@
 
 <header class="nav">
   <div class="wrap">
-    <a href="#top" class="logo" aria-label="Coast, back to top">Coast</a>
+    <a href="#top" class="logo" aria-label="Coast, back to top"><img src="media/coast-icon.png" alt="" width="36" height="36" />Coast</a>
     <a class="btn" href="https://play.google.com/store/apps/details?id=in.coastapp.app" target="_blank" rel="noopener">Get the app</a>
   </div>
 </header>
@@ -596,7 +598,7 @@
 
 <footer>
   <div class="wrap foot">
-    <a href="#top" class="logo">Coast</a>
+    <a href="#top" class="logo"><img src="media/coast-icon.png" alt="" width="36" height="36" />Coast</a>
     <nav aria-label="Footer">
       <a href="privacy-policy.html">Privacy</a>
       <a href="terms-of-service.html">Terms</a>
